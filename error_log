@@ -1,0 +1,78 @@
+[26-Nov-2026 17:31:45 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function getActiveAnnouncements() in /home/mila3afecomtr/public_html/theme/header.php:122
+Stack trace:
+#0 /home/mila3afecomtr/public_html/index.php(8): require_once()
+#1 {main}
+  thrown in /home/mila3afecomtr/public_html/theme/header.php on line 122
+[26-Nov-2026 17:31:48 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function getActiveAnnouncements() in /home/mila3afecomtr/public_html/theme/header.php:122
+Stack trace:
+#0 /home/mila3afecomtr/public_html/index.php(8): require_once()
+#1 {main}
+  thrown in /home/mila3afecomtr/public_html/theme/header.php on line 122
+[29-Nov-2026 21:39:08 UTC] PHP Parse error:  syntax error, unexpected identifier "Medya", expecting ")" in /home/mila3afecomtr/public_html/theme/footer.php on line 157
+[30-Nov-2026 22:31:24 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function videoUrl() in /home/mila3afecomtr/public_html/videos.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/mila3afecomtr/public_html/videos.php on line 19
+[30-Nov-2026 22:31:27 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function videoUrl() in /home/mila3afecomtr/public_html/videos.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/mila3afecomtr/public_html/videos.php on line 19
+[30-Nov-2026 22:31:30 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function videoUrl() in /home/mila3afecomtr/public_html/videos.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/mila3afecomtr/public_html/videos.php on line 19
+[30-Nov-2026 22:31:34 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function videoUrl() in /home/mila3afecomtr/public_html/videos.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/mila3afecomtr/public_html/videos.php on line 19
+[30-Nov-2026 22:31:48 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function videoUrl() in /home/mila3afecomtr/public_html/videos.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/mila3afecomtr/public_html/videos.php on line 19
+[30-Nov-2026 22:32:00 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'slug' in 'WHERE' in /home/mila3afecomtr/public_html/video.php:11
+Stack trace:
+#0 /home/mila3afecomtr/public_html/video.php(11): PDOStatement->execute()
+#1 {main}
+  thrown in /home/mila3afecomtr/public_html/video.php on line 11
+[30-Nov-2026 22:32:03 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'slug' in 'WHERE' in /home/mila3afecomtr/public_html/video.php:11
+Stack trace:
+#0 /home/mila3afecomtr/public_html/video.php(11): PDOStatement->execute()
+#1 {main}
+  thrown in /home/mila3afecomtr/public_html/video.php on line 11
+[30-Nov-2026 22:32:03 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'slug' in 'WHERE' in /home/mila3afecomtr/public_html/video.php:11
+Stack trace:
+#0 /home/mila3afecomtr/public_html/video.php(11): PDOStatement->execute()
+#1 {main}
+  thrown in /home/mila3afecomtr/public_html/video.php on line 11
+[30-Nov-2026 22:32:58 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'slug' in 'WHERE' in /home/mila3afecomtr/public_html/video.php:11
+Stack trace:
+#0 /home/mila3afecomtr/public_html/video.php(11): PDOStatement->execute()
+#1 {main}
+  thrown in /home/mila3afecomtr/public_html/video.php on line 11
+[30-Nov-2026 22:32:59 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'slug' in 'WHERE' in /home/mila3afecomtr/public_html/video.php:11
+Stack trace:
+#0 /home/mila3afecomtr/public_html/video.php(11): PDOStatement->execute()
+#1 {main}
+  thrown in /home/mila3afecomtr/public_html/video.php on line 11
+[30-Nov-2026 22:32:59 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'slug' in 'WHERE' in /home/mila3afecomtr/public_html/video.php:11
+Stack trace:
+#0 /home/mila3afecomtr/public_html/video.php(11): PDOStatement->execute()
+#1 {main}
+  thrown in /home/mila3afecomtr/public_html/video.php on line 11
+[30-Nov-2026 22:32:59 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'slug' in 'WHERE' in /home/mila3afecomtr/public_html/video.php:11
+Stack trace:
+#0 /home/mila3afecomtr/public_html/video.php(11): PDOStatement->execute()
+#1 {main}
+  thrown in /home/mila3afecomtr/public_html/video.php on line 11
+[30-Nov-2026 22:33:02 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function videoUrl() in /home/mila3afecomtr/public_html/videos.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/mila3afecomtr/public_html/videos.php on line 19
+[30-Nov-2026 22:33:35 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function videoUrl() in /home/mila3afecomtr/public_html/videos.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/mila3afecomtr/public_html/videos.php on line 19
+[30-Nov-2026 22:33:35 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function videoUrl() in /home/mila3afecomtr/public_html/videos.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/mila3afecomtr/public_html/videos.php on line 19
